@@ -29,7 +29,7 @@
 
 ```bash
 git clone https://github.com/0xEarlyBird/maze.git
-cd maze
+cd maze/src
 ```
 
 ### 2. Сборка проекта
